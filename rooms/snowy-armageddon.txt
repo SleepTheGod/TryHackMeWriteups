@@ -1,0 +1,13 @@
+Answer the questions below
+
+Q1.) What is the content of the first flag?
+
+admin:Y3tiStarCur!ouspassword=admin
+THM{YETI_ON_SCREEN_ELUSIVE_CAMERA_STAR}
+Answer : THM{YETI_ON_SCREEN_ELUSIVE_CAMERA_STAR}
+
+Q2.) What is the content of the yetikey2.txt file?
+
+2-K@bWJ5oHFCR8o%whAvK5qw8Sp$5qf!nCqGM3ksaK
+Answer : 2-K@bWJ5oHFCR8o%whAvK5qw8Sp$5qf!nCqGM3ksaK
+
