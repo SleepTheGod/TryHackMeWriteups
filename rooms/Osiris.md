@@ -4,7 +4,7 @@ Reorganized walkthrough based on the supplied notes. Screenshot
 references are preserved and the sequence is clarified. The source warns
 that target and attacker IP addresses may differ between runs.
 
-> **Scope:** This rewrite explains the findings and attack-chain
+> **Scope:** This rewrite explains the findings and attack-chain 
 > concepts. It does not reproduce operational instructions for evading
 > Defender, deploying reverse shells, dumping credentials, weakening
 > remote-access controls, or compromising the domain controller.
